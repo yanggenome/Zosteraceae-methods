@@ -1,0 +1,7 @@
+sample	species	Dsuite_group	R1	R2	gVCF
+Pi	Phyllospadix iwatensis	Outgroup	Unknown_CS947-S02-004R0002_good_1.fq.gz	Unknown_CS947-S02-004R0002_good_2.fq.gz	Pi.g.vcf.gz
+Za	Zostera asiatica	ZAA	Unknown_DA259-001R0001_good_1.fq.gz	Unknown_DA259-001R0001_good_2.fq.gz	Za.g.vcf.gz
+ZL	Zostera caulescens	ZLL	Unknown_CS947-S05-001R0001_good_1.fq.gz	Unknown_CS947-S05-001R0001_good_2.fq.gz	ZL.g.vcf.gz
+ZS	Zostera caespitosa	ZSS	Unknown_CS947-S02-004R0001_good_1.fq.gz	Unknown_CS947-S02-004R0001_good_2.fq.gz	ZS.g.vcf.gz
+zm10	Zostera marina	zm100	zm10-WGS_L1_UDI035.R1.fastq.gz	zm10-WGS_L1_UDI035.R2.fastq.gz	Zm10.g.vcf.gz
+ZP	Zostera pacifica	ZPP	SRR32753593_1.fastq.gz	SRR32753593_2.fastq.gz	ZP.g.vcf.gz

@@ -1,0 +1,6 @@
+Pi	Outgroup
+Za	ZAA
+ZL	ZLL
+ZS	ZSS
+zm10	zm100
+ZP	ZPP

@@ -1,0 +1,2 @@
+14 1
+((Potamogeton_acutifolius.pep,Zucao.pep),(((((Zj_N.pep,(Nn.pep,Zj_S.pep)),nanozostera_muelleri_protein),On.pep),((ZL.pep,(ZS.pep,(Zm10_clean.pep,Zpac1022-Sio2.v1.prot))),Za_clean)),(Pi.pep,Pt_male_final.pep))'>0.153<0.222')'>0.454<0.675';
